@@ -1,0 +1,26 @@
+References,Quantity,Value,Description,Manufacturer,MPN,Footprint / note
+"C1, C3",2,470u 35V,"470 uF 35 V low-ESR electrolytic, 10 mm dia, 5 mm pitch",Panasonic,EEU-FR1V471,CP_Radial_D10.0mm_P5.00mm
+"C2, C4, C5",3,100n 50V,100 nF 50 V X7R 1206,Yageo,CC1206KRX7R9BB104,C_1206_3216Metric_Pad1.33x1.80mm_HandSolder
+D1,1,1.5KE18A,"TVS 1500 W unidirectional, 15.3 V standoff, 25.2 V clamp, DO-201",Littelfuse,1.5KE18A,D_DO-201AE_P15.24mm_Horizontal
+"D2, D3",2,1N5822,"Schottky 3 A 40 V flyback diode, DO-201AD",onsemi,1N5822G,D_DO-201AD_P15.24mm_Horizontal
+"D4, D5",2,VALVE 1 red / VALVE 2 red,LED 3 mm red diffused,Kingbright,WP710A10ID,LED_D3.0mm
+D6,1,PWR green,LED 3 mm green diffused,Kingbright,WP710A10GD,LED_D3.0mm
+F1,1,5A mini blade,Mini blade fuse holder + Littelfuse 0297005.WXNV (5 A MINI blade fuse),Keystone,3568,Fuseholder_Blade_Mini_Keystone_3568
+"F2, F3",2,2A mini blade,Mini blade fuse holder + Littelfuse 0297002.WXNV (2 A MINI blade fuse),Keystone,3568,Fuseholder_Blade_Mini_Keystone_3568
+"J1, J2, J3, J4, J5, J6",6,BATT 12V IN / 12V OUT to buck / 5V IN from buck / 5V OUT to Pi / VALVE 1 / VALVE 2,"MKDS 1,5/2-5,08 screw terminal, 2-way, 5.08 mm",Phoenix Contact,1715721,"TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+JP1,1,CONV / USB,1x3 pin header 2.54 mm + jumper shunt Sullins QPC02SXGN-RC,Harwin,M20-9990345,PinHeader_1x03_P2.54mm_Vertical
+"Q1, Q2",2,IRLML6344,"N-MOSFET 30 V 5 A, 37 mOhm max at VGS 2.5 V, SOT-23",Infineon,IRLML6344TRPBF,SOT-23_Handsoldering
+"R1, R5, R8",3,100k 1% / 100k,100 k 1 % 1206,Yageo,RC1206FR-07100KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+R2,1,20k 1%,20 k 1 % 1206,Yageo,RC1206FR-0720KL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"R3, R6, R9",3,2k2,2.2 k 1 % 1206,Yageo,RC1206FR-072K2L,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"R4, R7",2,100R,100 R 1 % 1206,Yageo,RC1206FR-07100RL,R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+"SW1, SW2",2,AUTO-OFF-ON,"Miniature toggle SPDT ON-OFF-ON, PC terminals 4.7 mm pitch (MTS-103 type fits too)",C&K,7103SYCQE,SW_Toggle_SPDT_Mini_P4.7mm
+U1,1,Heltec WiFi LoRa 32 V3,"Module, plugs into 2 x 1x18 socket 2.54 mm (Samtec SSW-118-01-T-S)",Heltec,HTIT-WB32LA (WiFi LoRa 32 V3),Heltec_WiFi_LoRa_32_V3_Socket
+(for U1),2,1x18 socket,"Female header 1x18, 2.54 mm, about 8.5 mm tall, for the Heltec",Samtec,SSW-118-01-T-S,part of U1 footprint
+(for U1),2,1x18 pin header,"Male header 1x18, 2.54 mm, soldered to the Heltec (usually supplied with it)",,,-
+(for F1),1,5 A fuse,MINI blade fuse 5 A 32 V,Littelfuse,0297005.WXNV,fits Keystone 3568
+"(for F2, F3)",2,2 A fuse,MINI blade fuse 2 A 32 V,Littelfuse,0297002.WXNV,fits Keystone 3568
+(for JP1),1,Jumper shunt,2.54 mm jumper shunt,Sullins,QPC02SXGN-RC,-
+(off board),1,5 V / 5 A buck module,"Ready-made step-down module, 12 V in (must accept 9-16 V), 5 V 5 A out, wired to J2 and J3",,to be chosen,-
+(off board),1,10 A battery fuse,"Inline blade fuse holder with 10 A fuse, at the battery positive",,to be chosen,-
+(off board),4,M3 screw + standoff,"Board mounting, four corners",,,-

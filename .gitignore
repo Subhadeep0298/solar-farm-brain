@@ -1,0 +1,19 @@
+# KiCad
+*-backups/
+*.kicad_prl
+*.lck
+*.bak
+*-bak
+_autosave-*
+fp-info-cache
+~$*
+
+# Firmware builds and secrets
+.pio/
+build/
+.env
+secrets.h
+
+# System
+.DS_Store
+Thumbs.db
